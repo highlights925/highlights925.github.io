@@ -1,19 +1,19 @@
 {
   "profileUrl": "https://scholar.google.com/citations?user=F_aQcNMAAAAJ&hl=zh-CN",
-  "updatedAt": "2026-11-23T13:16:18+00:00",
+  "updatedAt": "2026-11-30T14:01:24+00:00",
   "stats": {
-    "citations": 44,
-    "hIndex": 3,
+    "citations": 46,
+    "hIndex": 4,
     "i10index": 2
   },
   "papers": [
     {
-      "title": "Capacity estimation of lithium-ion battery with multi-task autoencoder and empirical mode decomposition",
-      "citations": 13,
+      "title": "Root cause analysis for industrial process anomalies through the integration of knowledge graph and large language model",
+      "citations": 14,
       "year": 2024
     },
     {
-      "title": "Root cause analysis for industrial process anomalies through the integration of knowledge graph and large language model",
+      "title": "Capacity estimation of lithium-ion battery with multi-task autoencoder and empirical mode decomposition",
       "citations": 13,
       "year": 2024
     },
@@ -24,7 +24,7 @@
     },
     {
       "title": "Named entity recognition based on anchor span for manufacturing knowledge extraction",
-      "citations": 3,
+      "citations": 4,
       "year": 2025
     },
     {
